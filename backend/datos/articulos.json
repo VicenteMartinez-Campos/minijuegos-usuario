@@ -1,0 +1,12 @@
+[
+  { "id": 1, "nombre": "Gorra roja", "ranura": "cabeza", "nivel": "basico", "precio": 200, "imagen": "img/articulos/gorra-roja.svg" },
+  { "id": 2, "nombre": "Camiseta azul", "ranura": "cuerpo", "nivel": "basico", "precio": 150, "imagen": "img/articulos/camiseta-azul.svg" },
+  { "id": 3, "nombre": "Zapatillas blancas", "ranura": "calzado", "nivel": "basico", "precio": 180, "imagen": "img/articulos/zapatillas-blancas.svg" },
+  { "id": 4, "nombre": "Gafas de sol", "ranura": "accesorio", "nivel": "basico", "precio": 120, "imagen": "img/articulos/gafas-sol.svg" },
+  { "id": 5, "nombre": "Casco de bronce", "ranura": "cabeza", "nivel": "bronce", "precio": 400, "imagen": "img/articulos/casco-bronce.svg" },
+  { "id": 6, "nombre": "Chaqueta verde", "ranura": "cuerpo", "nivel": "bronce", "precio": 450, "imagen": "img/articulos/chaqueta-verde.svg" },
+  { "id": 7, "nombre": "Botas marrones", "ranura": "calzado", "nivel": "bronce", "precio": 350, "imagen": "img/articulos/botas-marrones.svg" },
+  { "id": 8, "nombre": "Corona de plata", "ranura": "cabeza", "nivel": "plata", "precio": 900, "imagen": "img/articulos/corona-plata.svg" },
+  { "id": 9, "nombre": "Capa de plata", "ranura": "cuerpo", "nivel": "plata", "precio": 1200, "imagen": "img/articulos/capa-plata.svg" },
+  { "id": 10, "nombre": "Reloj de plata", "ranura": "accesorio", "nivel": "plata", "precio": 800, "imagen": "img/articulos/reloj-plata.svg" }
+]
