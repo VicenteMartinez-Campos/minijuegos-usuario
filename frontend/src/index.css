@@ -10,3 +10,5 @@ main {
   margin: 0 auto;
   padding: 1rem;
 }
+
+.menu__enlace.active { font-weight: bold; }
